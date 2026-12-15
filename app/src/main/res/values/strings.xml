@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compass Quest</string>
+    <string name="scan_card">Scan card</string>
+    <string name="refresh_location">Refresh</string>
+    <string name="use_default">Use classroom</string>
+    <string name="missions">Destinations</string>
+    <string name="reset">Reset</string>
+    <string name="found_in">✓ %1$s s</string>
+    <string name="to_find">to find</string>
+    <string name="hint_done">Found in %1$s s – scan another card</string>
+    <string name="hint_no_location">Waiting for location…</string>
+    <string name="hint_no_compass">Waiting for compass…</string>
+    <string name="hint_on_target">On target – hold steady!</string>
+    <string name="hint_turn_right">Turn right %1$d°</string>
+    <string name="hint_turn_left">Turn left %1$d°</string>
+    <string name="bearing_value">Target %1$d° %2$s</string>
+    <string name="heading_value">you face %1$d°</string>
+    <string name="location_unknown">Location unknown</string>
+    <string name="location_default">Classroom (default): %1$s</string>
+    <string name="location_device">You: %1$s (±%2$d m)</string>
+    <string name="compass_warning">Compass inaccurate – wave the phone in a figure 8, keep it away from metal and laptops</string>
+    <string name="no_compass">This device has no rotation vector sensor</string>
+    <string name="added">Added: %1$s</string>
+    <string name="duplicate">Already on the list: %1$s</string>
+    <string name="invalid">Not a destination card: %1$s</string>
+    <string name="found_title">Found: %1$s</string>
+    <string name="found_text">%1$s away. You found it in %2$s s.</string>
+    <string name="all_found_title">Trip complete!</string>
+    <string name="all_found_text">You pointed to %1$d places, %2$s in total.</string>
+    <string name="channel_name">Missions</string>
+    <string name="channel_description">Found destinations and trip summary</string>
+    <string name="scan_hint">Point the camera at a destination card</string>
+    <string name="camera_denied">Camera permission is needed to scan cards</string>
+    <string name="close">Close</string>
+    <string name="arrow_description">Arrow pointing to the destination</string>
+    <string name="hot_cold">Hot/cold</string>
+    <string name="radar_description">Radar with all destinations</string>
+</resources>

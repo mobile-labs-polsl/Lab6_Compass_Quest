@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Compass needle: red tip points to the target, grey tail. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <path android:fillColor="#E53935" android:pathData="M50,4 L64,50 L36,50 Z" />
+    <path android:fillColor="#90A4AE" android:pathData="M36,50 L64,50 L50,96 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M50,44 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+</vector>
